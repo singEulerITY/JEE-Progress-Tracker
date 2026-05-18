@@ -1,0 +1,8 @@
+{
+  "name": "NEET/JEE Progress Tracker",
+  "description": "Comprehensive progress tracker for Physics, Chemistry, and Maths topics, featuring test schedule management and performance analytics based on the user's provided study plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
